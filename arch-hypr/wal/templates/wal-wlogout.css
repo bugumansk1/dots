@@ -1,0 +1,12 @@
+@define-color bar-bg rgba({background.rgb}, 0.3);
+
+@define-color main-bg rgba({background}.0.3);
+@define-color main-fg rgb({foreground.rgb});
+
+@define-color wb-act-bg {background};
+@define-color wb-act-fg rgb({foreground.rgb});
+
+@define-color wb-hvr-bg {background};
+@define-color wb-hvr-fg rgb({foreground.rgb});
+
+@define-color critical #eb6f92;
